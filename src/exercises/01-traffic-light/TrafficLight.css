@@ -66,7 +66,8 @@ body {
 }
 
 .actions {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 12px;
 }
 
@@ -80,7 +81,14 @@ body {
   cursor: pointer;
 }
 
+.actions button:nth-child(2) {
+  background-color: #55333b;
+  color: #fff;
+}
+
 .actions button:last-child {
+  grid-column: 1 / -1;
+  margin: 0 auto;
   background-color: #e2e8f0;
   color: #334155;
 }
